@@ -1,0 +1,492 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:11.24,0:00:13.66,Default,,0,0,0,,["Bloom" by Necry Talkie playing]
+Dialogue: 0,0:01:38.79,0:01:40.21,Default,,0,0,0,,[song ends]
+Dialogue: 0,0:01:42.16,0:01:44.08,Default,,0,0,0,,[gentle music playing]
+Dialogue: 0,0:01:44.17,0:01:46.17,Default,,0,0,0,,[narrator reading]
+Dialogue: 0,0:02:03.48,0:02:05.40,Default,,0,0,0,,[dramatic swell]
+Dialogue: 0,0:02:07.90,0:02:10.57,Default,,0,0,0,,[interviewer] Is it true neither of you\Nhave acted before?
+Dialogue: 0,0:02:10.65,0:02:15.57,Default,,0,0,0,,Yes. But we're very, very famous,\Nand that's basically the same thing.
+Dialogue: 0,0:02:15.66,0:02:17.29,Default,,0,0,0,,[crowd singing "Black Sheep" by Metric]
+Dialogue: 0,0:02:17.37,0:02:19.87,Default,,0,0,0,,♪ Hello again, friend of a friend ♪
+Dialogue: 0,0:02:19.95,0:02:21.99,Default,,0,0,0,,♪ I knew you when ♪
+Dialogue: 0,0:02:23.87,0:02:29.54,Default,,0,0,0,,♪ Our common goal\NWas waiting for the world to end ♪
+Dialogue: 0,0:02:31.26,0:02:32.85,Default,,0,0,0,,♪ Now that the truth… ♪
+Dialogue: 0,0:02:34.63,0:02:37.01,Default,,0,0,0,,We're rock stars. We do what we want.
+Dialogue: 0,0:02:37.51,0:02:40.31,Default,,0,0,0,,And what we want right now\Nis to be movie stars.
+Dialogue: 0,0:02:40.39,0:02:41.60,Default,,0,0,0,,[Envy] Mm-hmm.
+Dialogue: 0,0:02:41.68,0:02:43.93,Default,,0,0,0,,[crowd continues singing "Black Sheep"]
+Dialogue: 0,0:02:45.69,0:02:46.69,Default,,0,0,0,,[song ends]
+Dialogue: 0,0:02:47.90,0:02:51.24,Default,,0,0,0,,People keep asking me\Nif the movie lives up to my "vision."
+Dialogue: 0,0:02:51.32,0:02:53.61,Default,,0,0,0,,I guess, if I'm being honest,
+Dialogue: 0,0:02:53.69,0:02:56.61,Default,,0,0,0,,this whole shoot\Ndoes feel a little blurry.
+Dialogue: 0,0:02:57.20,0:02:59.37,Default,,0,0,0,,-My mom says I should get my eyes checked.\N-[bloops]
+Dialogue: 0,0:03:00.24,0:03:03.24,Default,,0,0,0,,We're just trying\Nto honor Mister Neil's tremendous script,
+Dialogue: 0,0:03:03.33,0:03:07.08,Default,,0,0,0,,which I think is truly a tribute\Nto this great city.
+Dialogue: 0,0:03:07.17,0:03:11.17,Default,,0,0,0,,I'd even go so far as to say Toronto\Nis a character in the movie.
+Dialogue: 0,0:03:11.25,0:03:13.17,Default,,0,0,0,,A major character.
+Dialogue: 0,0:03:13.26,0:03:15.39,Default,,0,0,0,,Really? He said that?
+Dialogue: 0,0:03:16.43,0:03:18.56,Default,,0,0,0,,Who did he cast to play Toronto?
+Dialogue: 0,0:03:19.55,0:03:21.01,Default,,0,0,0,,[interviewer] Uh, guys,
+Dialogue: 0,0:03:21.10,0:03:23.98,Default,,0,0,0,,aren't we supposed to be interviewing\NEnvy Adams' stunt double now?
+Dialogue: 0,0:03:24.06,0:03:26.15,Default,,0,0,0,,-[Ramona panting]\N-[loud crash]
+Dialogue: 0,0:03:26.23,0:03:27.06,Default,,0,0,0,,[whoosh]
+Dialogue: 0,0:03:27.65,0:03:29.65,Default,,0,0,0,,Hey, I'm Ramona Flowers.
+Dialogue: 0,0:03:29.73,0:03:32.94,Default,,0,0,0,,They said I should come talk to you?\NIt's my first day.
+Dialogue: 0,0:03:33.03,0:03:35.28,Default,,0,0,0,,[interviewer] You're the stunt double\Nfor Ramona Flowers,
+Dialogue: 0,0:03:35.36,0:03:38.78,Default,,0,0,0,,and your name is also Ramona Flowers?
+Dialogue: 0,0:03:38.86,0:03:40.70,Default,,0,0,0,,[whimsical music playing]
+Dialogue: 0,0:03:40.78,0:03:41.74,Default,,0,0,0,,-[bloop]\N-Mm-hmm.
+Dialogue: 0,0:03:44.41,0:03:47.62,Default,,0,0,0,,Is that Ramona Flowers, the stunt double,\Nor Ramona Flowers the character?
+Dialogue: 0,0:03:47.71,0:03:51.80,Default,,0,0,0,,[Ramona] I'm a physical person,\Nbut I never thought about stunt work.
+Dialogue: 0,0:03:52.92,0:03:54.84,Default,,0,0,0,,Turns out I'm pretty good at it.
+Dialogue: 0,0:03:54.92,0:03:56.59,Default,,0,0,0,,-[Envy] Ramona!\N-Huh?
+Dialogue: 0,0:03:56.67,0:03:57.75,Default,,0,0,0,,[whoosh]
+Dialogue: 0,0:03:57.84,0:04:00.51,Default,,0,0,0,,When you're done up there,\NI've got another stunt for you.
+Dialogue: 0,0:04:00.59,0:04:01.59,Default,,0,0,0,,[Ramona] No problem.
+Dialogue: 0,0:04:01.68,0:04:02.68,Default,,0,0,0,,-[whoosh]\N-Great.
+Dialogue: 0,0:04:02.76,0:04:06.51,Default,,0,0,0,,I need you to run over to my hotel room\Nand give my dog some medication.
+Dialogue: 0,0:04:06.60,0:04:08.73,Default,,0,0,0,,It'll be in a blue bag on the counter.
+Dialogue: 0,0:04:09.23,0:04:10.82,Default,,0,0,0,,-[whoosh]\N-[chimes]
+Dialogue: 0,0:04:10.90,0:04:11.82,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:04:13.15,0:04:15.86,Default,,0,0,0,,[interviewer] Do you think this could be\Nthe beginning of a new career?
+Dialogue: 0,0:04:15.94,0:04:18.57,Default,,0,0,0,,Actually, I only took this job\Nbecause security realized
+Dialogue: 0,0:04:18.65,0:04:21.57,Default,,0,0,0,,I wasn't working on the movie,\Nand I needed an excuse to be on set
+Dialogue: 0,0:04:21.66,0:04:25.04,Default,,0,0,0,,so I could get close enough to Todd\Nto find out if he used a vegan portal
+Dialogue: 0,0:04:25.12,0:04:27.66,Default,,0,0,0,,to kidnap this guy\NI went out with one time.
+Dialogue: 0,0:04:28.54,0:04:29.37,Default,,0,0,0,,[whoosh]
+Dialogue: 0,0:04:29.46,0:04:31.25,Default,,0,0,0,,[interviewer] Uh, what?
+Dialogue: 0,0:04:31.33,0:04:33.75,Default,,0,0,0,,[assistant] Quiet!\NWe're rehearsing, people!
+Dialogue: 0,0:04:33.84,0:04:35.72,Default,,0,0,0,,All right, I guess we're\Ngonna work on blocking
+Dialogue: 0,0:04:35.80,0:04:38.05,Default,,0,0,0,,while our diva gaffer does his thing.
+Dialogue: 0,0:04:38.84,0:04:41.47,Default,,0,0,0,,Todd, do you know what blocking is?
+Dialogue: 0,0:04:41.55,0:04:42.51,Default,,0,0,0,,-Hold it.\N-[Ramona] Hmm?
+Dialogue: 0,0:04:42.59,0:04:44.13,Default,,0,0,0,,[Envy] No stunts today.
+Dialogue: 0,0:04:44.22,0:04:47.39,Default,,0,0,0,,-I… I just wanted to ask Todd--\N-[Envy] You're not wanted here, Ramona.
+Dialogue: 0,0:04:47.47,0:04:49.43,Default,,0,0,0,,Todd is busy.
+Dialogue: 0,0:04:49.52,0:04:52.02,Default,,0,0,0,,We're acting, okay?
+Dialogue: 0,0:04:52.52,0:04:53.98,Default,,0,0,0,,So, skate on.
+Dialogue: 0,0:04:54.06,0:04:56.06,Default,,0,0,0,,[melancholy music playing]
+Dialogue: 0,0:04:57.19,0:04:59.74,Default,,0,0,0,,As you can see,\Nthe lighting in the scene is super dark
+Dialogue: 0,0:04:59.82,0:05:02.82,Default,,0,0,0,,to represent the darkness in Scott's soul.
+Dialogue: 0,0:05:02.91,0:05:05.83,Default,,0,0,0,,[interviewer]\NUh, Young Neil, your glasses.
+Dialogue: 0,0:05:05.91,0:05:08.41,Default,,0,0,0,,[Young Neil] Huh? Yeah,\NI finally got a prescription.
+Dialogue: 0,0:05:09.41,0:05:12.00,Default,,0,0,0,,-[interviewer] Th… They're sunglasses.\N-Huh?
+Dialogue: 0,0:05:13.08,0:05:15.71,Default,,0,0,0,,Oh, wow! [chuckles]
+Dialogue: 0,0:05:15.79,0:05:17.42,Default,,0,0,0,,I was wondering.
+Dialogue: 0,0:05:18.88,0:05:20.92,Default,,0,0,0,,[interviewer] There's no precedent\Nfor the path you've taken.
+Dialogue: 0,0:05:21.01,0:05:22.60,Default,,0,0,0,,From heckling on the sidelines
+Dialogue: 0,0:05:22.68,0:05:26.18,Default,,0,0,0,,to co-lead\Nin a major Canadian blockbuster.
+Dialogue: 0,0:05:26.26,0:05:27.47,Default,,0,0,0,,Can you speak to that?
+Dialogue: 0,0:05:28.02,0:05:32.32,Default,,0,0,0,,I decided the only thing better\Nthan being me, was getting paid to be me.
+Dialogue: 0,0:05:32.39,0:05:34.18,Default,,0,0,0,,Why be Wallace Wells for free?
+Dialogue: 0,0:05:35.52,0:05:36.69,Default,,0,0,0,,[assistant] Quiet on the set!
+Dialogue: 0,0:05:37.40,0:05:41.78,Default,,0,0,0,,[slate girl] Scott Pilgrim's\NPrecious Little Life, scene 43, take one.
+Dialogue: 0,0:05:41.86,0:05:44.40,Default,,0,0,0,,-[board claps]\N-[director] And action!
+Dialogue: 0,0:05:49.29,0:05:53.50,Default,,0,0,0,,Why don't we try having Scott\Ngently put his hand on Ramona's back?
+Dialogue: 0,0:05:54.71,0:05:57.21,Default,,0,0,0,,-No, no, no, no, cut!\N-[Envy and Todd moan]
+Dialogue: 0,0:05:57.92,0:06:02.09,Default,,0,0,0,,[slate girl] Scott Pilgrim's\NPrecious Little Life, scene 43, take two.
+Dialogue: 0,0:06:02.17,0:06:04.21,Default,,0,0,0,,-[board claps]\N-[director] And action!
+Dialogue: 0,0:06:04.97,0:06:08.22,Default,,0,0,0,,All right, Todd,\Njust a gentle little touch.
+Dialogue: 0,0:06:11.23,0:06:13.73,Default,,0,0,0,,-[twirling]\N-[romantic music plays]
+Dialogue: 0,0:06:14.23,0:06:16.07,Default,,0,0,0,,[both moaning]
+Dialogue: 0,0:06:16.15,0:06:18.65,Default,,0,0,0,,[Young Neil] A movie set\Nis kinda like a chemistry set.
+Dialogue: 0,0:06:19.27,0:06:21.86,Default,,0,0,0,,-Some people just have too much chemistry.\N-Huh?
+Dialogue: 0,0:06:21.94,0:06:25.24,Default,,0,0,0,,[Young Neil] And what happens when you mix\Na bunch of volatile chemicals?
+Dialogue: 0,0:06:25.32,0:06:26.74,Default,,0,0,0,,[man] You get an explosion.
+Dialogue: 0,0:06:26.82,0:06:28.95,Default,,0,0,0,,-You do? That's dangerous!\N-[loud explosion]
+Dialogue: 0,0:06:29.03,0:06:32.53,Default,,0,0,0,,Why are we mixing volatile chemicals\Non a movie set in the first place?
+Dialogue: 0,0:06:32.62,0:06:34.75,Default,,0,0,0,,[slate girl] Scene 43, take 18.
+Dialogue: 0,0:06:34.83,0:06:36.29,Default,,0,0,0,,-[board claps]\N-[director] Action!
+Dialogue: 0,0:06:36.38,0:06:38.55,Default,,0,0,0,,-[romantic music playing]\N-[both moaning]
+Dialogue: 0,0:06:38.63,0:06:40.17,Default,,0,0,0,,[slate girl] Scene 43, take 32!
+Dialogue: 0,0:06:40.25,0:06:41.54,Default,,0,0,0,,-[board claps]\N-[director] Action!
+Dialogue: 0,0:06:41.63,0:06:43.55,Default,,0,0,0,,[romantic music continues]
+Dialogue: 0,0:06:43.63,0:06:45.51,Default,,0,0,0,,[slate girl] Scene 43, take 43.
+Dialogue: 0,0:06:45.59,0:06:47.30,Default,,0,0,0,,-[board claps]\N-[director yells] Action!
+Dialogue: 0,0:06:47.39,0:06:49.81,Default,,0,0,0,,-[romantic music continues]\N-[roars]
+Dialogue: 0,0:06:49.89,0:06:50.77,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:06:50.85,0:06:53.81,Default,,0,0,0,,[howls]
+Dialogue: 0,0:06:53.89,0:06:56.27,Default,,0,0,0,,-[Envy and Todd moaning]\N-[music continues, distorts]
+Dialogue: 0,0:06:56.35,0:06:58.64,Default,,0,0,0,,[Envy] We've been together\Nsince we were 11 years old.
+Dialogue: 0,0:06:58.73,0:07:01.48,Default,,0,0,0,,Every day more magical than the last.
+Dialogue: 0,0:07:01.57,0:07:02.78,Default,,0,0,0,,Right, baby?
+Dialogue: 0,0:07:02.86,0:07:05.36,Default,,0,0,0,,Vegans are unusually loyal\Nto their partners.
+Dialogue: 0,0:07:05.45,0:07:07.37,Default,,0,0,0,,They never waver.
+Dialogue: 0,0:07:07.45,0:07:08.66,Default,,0,0,0,,That's true.
+Dialogue: 0,0:07:09.45,0:07:11.87,Default,,0,0,0,,[Envy and Todd moaning]
+Dialogue: 0,0:07:11.95,0:07:12.99,Default,,0,0,0,,[dramatic sting]
+Dialogue: 0,0:07:13.70,0:07:16.62,Default,,0,0,0,,-Hey, buddy, it's not that bad.\N-Huh?
+Dialogue: 0,0:07:17.12,0:07:19.37,Default,,0,0,0,,Maybe we just need to rethink the scene.
+Dialogue: 0,0:07:19.46,0:07:22.59,Default,,0,0,0,,This is the dumb version. But what if…
+Dialogue: 0,0:07:22.67,0:07:24.55,Default,,0,0,0,,[whispering indistinctly]
+Dialogue: 0,0:07:24.63,0:07:25.76,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:07:25.84,0:07:27.13,Default,,0,0,0,,-Yes!\N-Hmm?
+Dialogue: 0,0:07:27.22,0:07:28.14,Default,,0,0,0,,Yes!
+Dialogue: 0,0:07:28.97,0:07:31.51,Default,,0,0,0,,[slate girl] Scene 43, take 44.
+Dialogue: 0,0:07:31.60,0:07:34.23,Default,,0,0,0,,-[board claps]\N-[director] And action!
+Dialogue: 0,0:07:37.02,0:07:39.44,Default,,0,0,0,,Scott and Wallace.\NLet's look at each other.
+Dialogue: 0,0:07:39.52,0:07:41.40,Default,,0,0,0,,Deep into each other's eyes.
+Dialogue: 0,0:07:41.48,0:07:43.36,Default,,0,0,0,,You've never seen\Neyes like these in your life.
+Dialogue: 0,0:07:43.44,0:07:44.98,Default,,0,0,0,,-[enchanted sparkling]\N-[bloops]
+Dialogue: 0,0:07:45.07,0:07:48.32,Default,,0,0,0,,You're forgetting Ramona,\Nforgetting all about her.
+Dialogue: 0,0:07:48.41,0:07:49.66,Default,,0,0,0,,[tender music playing]
+Dialogue: 0,0:07:49.74,0:07:52.95,Default,,0,0,0,,Now, kiss!\NKiss like your life depends on it!
+Dialogue: 0,0:07:53.04,0:07:55.88,Default,,0,0,0,,-[both moaning]\N-[tender music continues]
+Dialogue: 0,0:07:55.95,0:08:00.00,Default,,0,0,0,,[fireworks whistling, exploding]
+Dialogue: 0,0:08:04.55,0:08:06.14,Default,,0,0,0,,[Todd and Wallace moaning]
+Dialogue: 0,0:08:06.22,0:08:07.68,Default,,0,0,0,,-[music halts]\N-[director] Cut! Print!
+Dialogue: 0,0:08:07.76,0:08:11.93,Default,,0,0,0,,I think we're onto something here, gang.\NScott, Wallace, great work!
+Dialogue: 0,0:08:12.01,0:08:14.72,Default,,0,0,0,,-[flies buzzing]\N-I don't remember writing that part.
+Dialogue: 0,0:08:16.02,0:08:17.73,Default,,0,0,0,,[assistant] That's lunch, people!
+Dialogue: 0,0:08:19.02,0:08:19.85,Default,,0,0,0,,[growls]
+Dialogue: 0,0:08:20.56,0:08:21.39,Default,,0,0,0,,[scoffs]
+Dialogue: 0,0:08:22.02,0:08:23.73,Default,,0,0,0,,[breathing heavily]
+Dialogue: 0,0:08:23.82,0:08:25.03,Default,,0,0,0,,-[whoosh]\N-[exhales]
+Dialogue: 0,0:08:25.94,0:08:26.77,Default,,0,0,0,,Oh.
+Dialogue: 0,0:08:26.86,0:08:29.95,Default,,0,0,0,,-[fireworks bursting]\N-[horn blows]
+Dialogue: 0,0:08:31.11,0:08:32.20,Default,,0,0,0,,[Stephen and Knives] Ramona!
+Dialogue: 0,0:08:32.28,0:08:35.70,Default,,0,0,0,,Would you do us a huge favor\Nand give this to Envy Adams?
+Dialogue: 0,0:08:35.79,0:08:38.42,Default,,0,0,0,,We wrote a song\Nfor her to sing in the movie!
+Dialogue: 0,0:08:38.91,0:08:42.16,Default,,0,0,0,,Please! It's like a cross\Nbetween the last number in All That Jazz
+Dialogue: 0,0:08:42.25,0:08:43.88,Default,,0,0,0,,and the first number in Grease 2!
+Dialogue: 0,0:08:43.96,0:08:45.55,Default,,0,0,0,,[whimsical music plays]
+Dialogue: 0,0:08:46.88,0:08:48.42,Default,,0,0,0,,What just happened?
+Dialogue: 0,0:08:49.30,0:08:50.22,Default,,0,0,0,,Not sure.
+Dialogue: 0,0:08:50.72,0:08:53.06,Default,,0,0,0,,-Want to run lines in your trailer?\N-Huh?
+Dialogue: 0,0:08:53.14,0:08:57.69,Default,,0,0,0,,-[Todd and Wallace moaning]\N-[trailer creaking]
+Dialogue: 0,0:08:57.77,0:09:01.57,Default,,0,0,0,,[tender music playing]
+Dialogue: 0,0:09:01.65,0:09:02.61,Default,,0,0,0,,[Todd] Hmm.
+Dialogue: 0,0:09:02.69,0:09:07.19,Default,,0,0,0,,Hey, so, um…\NSo, quick question, um, about the script.
+Dialogue: 0,0:09:07.28,0:09:09.07,Default,,0,0,0,,Run lines in your trailer?
+Dialogue: 0,0:09:09.15,0:09:11.57,Default,,0,0,0,,-[Todd and Wallace moaning]\N-[trailer creaking]
+Dialogue: 0,0:09:12.36,0:09:13.70,Default,,0,0,0,,Lines in your trailer?
+Dialogue: 0,0:09:13.78,0:09:15.70,Default,,0,0,0,,[trailer creaking intensely]
+Dialogue: 0,0:09:16.70,0:09:17.83,Default,,0,0,0,,Lines? Trailer?
+Dialogue: 0,0:09:17.91,0:09:20.16,Default,,0,0,0,,-[trailer continues creaking]\N-[Wallace] Okay.
+Dialogue: 0,0:09:20.66,0:09:23.58,Default,,0,0,0,,[Envy] He's my best friend,\Nbest friend with benefits.
+Dialogue: 0,0:09:24.21,0:09:25.59,Default,,0,0,0,,It's a lifelong thing for us.
+Dialogue: 0,0:09:25.67,0:09:28.34,Default,,0,0,0,,Sure, we experimented with other people.
+Dialogue: 0,0:09:28.42,0:09:31.84,Default,,0,0,0,,He dated Ramona. I dated Scott Pilgrim.
+Dialogue: 0,0:09:31.93,0:09:33.97,Default,,0,0,0,,But he always came back to me.
+Dialogue: 0,0:09:35.01,0:09:36.34,Default,,0,0,0,,I'm his destiny.
+Dialogue: 0,0:09:37.10,0:09:38.35,Default,,0,0,0,,[Ramona] Me and Todd?
+Dialogue: 0,0:09:38.43,0:09:40.43,Default,,0,0,0,,Uh, yeah.
+Dialogue: 0,0:09:40.93,0:09:42.14,Default,,0,0,0,,[reminiscing music playing]
+Dialogue: 0,0:09:42.23,0:09:44.48,Default,,0,0,0,,He went to my high school junior year.
+Dialogue: 0,0:09:44.56,0:09:47.65,Default,,0,0,0,,He told me the love of his life\Nwas waiting for him back in Canada.
+Dialogue: 0,0:09:48.36,0:09:50.95,Default,,0,0,0,,He also told me\Nthat he liked to live in the moment.
+Dialogue: 0,0:09:51.49,0:09:53.99,Default,,0,0,0,,That generally meant sloppy make outs\Nbehind the school.
+Dialogue: 0,0:09:55.24,0:09:56.16,Default,,0,0,0,,[ethereal twinkle]
+Dialogue: 0,0:09:57.49,0:10:00.70,Default,,0,0,0,,[interviewer] Is it true he punched a hole\Nin the moon for you?
+Dialogue: 0,0:10:00.79,0:10:03.29,Default,,0,0,0,,-Teleported to the moon and--\N-[Ramona] Absolutely.
+Dialogue: 0,0:10:05.29,0:10:06.58,Default,,0,0,0,,Yes, he did.
+Dialogue: 0,0:10:06.67,0:10:09.21,Default,,0,0,0,,-The most romantic thing I've ever seen.\N-[tender music plays]
+Dialogue: 0,0:10:09.30,0:10:11.76,Default,,0,0,0,,-The most horrifying thing I've ever seen.\N-[dramatic music plays]
+Dialogue: 0,0:10:14.34,0:10:16.26,Default,,0,0,0,,[munching]
+Dialogue: 0,0:10:16.35,0:10:17.81,Default,,0,0,0,,[gentle music playing]
+Dialogue: 0,0:10:17.89,0:10:18.77,Default,,0,0,0,,Ramona.
+Dialogue: 0,0:10:18.85,0:10:20.85,Default,,0,0,0,,We need to talk about Scott Pilgrim.
+Dialogue: 0,0:10:20.93,0:10:22.10,Default,,0,0,0,,I'm Scott Pilgrim.
+Dialogue: 0,0:10:22.60,0:10:24.10,Default,,0,0,0,,-Ugh. No, I mean--\N-[Todd] Mmm.
+Dialogue: 0,0:10:25.56,0:10:27.52,Default,,0,0,0,,-Uh, hold that thought.\N-Huh?
+Dialogue: 0,0:10:27.61,0:10:28.49,Default,,0,0,0,,Wallace.
+Dialogue: 0,0:10:29.02,0:10:30.02,Default,,0,0,0,,[Wallace] Co-worker.
+Dialogue: 0,0:10:30.11,0:10:34.07,Default,,0,0,0,,-[whooshing]\N-[ethereal swell]
+Dialogue: 0,0:10:34.15,0:10:35.07,Default,,0,0,0,,[bloops]
+Dialogue: 0,0:10:35.16,0:10:36.12,Default,,0,0,0,,[Ramona] Ugh!
+Dialogue: 0,0:10:37.66,0:10:39.54,Default,,0,0,0,,[infomercial music playing]
+Dialogue: 0,0:10:39.62,0:10:40.95,Default,,0,0,0,,[narrator] At the end of day two,
+Dialogue: 0,0:10:41.04,0:10:44.88,Default,,0,0,0,,the production was\Nalready 17 million dollars over budget,
+Dialogue: 0,0:10:44.96,0:10:47.05,Default,,0,0,0,,with only three shots in the can.
+Dialogue: 0,0:10:49.80,0:10:50.84,Default,,0,0,0,,[music ends]
+Dialogue: 0,0:10:50.92,0:10:52.55,Default,,0,0,0,,Today I have a big fight scene,
+Dialogue: 0,0:10:52.63,0:10:56.26,Default,,0,0,0,,but I'm really hoping to pull Todd away\Nfrom Wallace for a few minutes.
+Dialogue: 0,0:10:56.34,0:10:57.17,Default,,0,0,0,,[bloops]
+Dialogue: 0,0:10:57.97,0:11:00.72,Default,,0,0,0,,They always seem to be\Nrunning lines in his trailer.
+Dialogue: 0,0:11:00.81,0:11:02.81,Default,,0,0,0,,You two have incredible chemistry…
+Dialogue: 0,0:11:03.31,0:11:05.23,Default,,0,0,0,,[Todd] What's it like working\Nwith Wallace Wells?
+Dialogue: 0,0:11:05.31,0:11:08.65,Default,,0,0,0,,[chuckles]\NHe's taught me so much about acting.
+Dialogue: 0,0:11:08.73,0:11:10.94,Default,,0,0,0,,-No. About living.\N-[tender music playing]
+Dialogue: 0,0:11:11.02,0:11:13.73,Default,,0,0,0,,What can you even say\Nabout a man like that?
+Dialogue: 0,0:11:13.82,0:11:16.24,Default,,0,0,0,,[tender music continues]
+Dialogue: 0,0:11:16.32,0:11:17.91,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:11:17.99,0:11:21.74,Default,,0,0,0,,-[yelling]\N-[whirring]
+Dialogue: 0,0:11:21.83,0:11:23.67,Default,,0,0,0,,-Babe?\N-Envy!
+Dialogue: 0,0:11:24.45,0:11:25.74,Default,,0,0,0,,I can't be with you anymore!
+Dialogue: 0,0:11:26.46,0:11:28.55,Default,,0,0,0,,-[chimes]\N-I'm in love with Wallace Wells!
+Dialogue: 0,0:11:29.17,0:11:30.51,Default,,0,0,0,,-What?\N-I…
+Dialogue: 0,0:11:31.17,0:11:33.88,Default,,0,0,0,,I'm changing! I feel myself changing.
+Dialogue: 0,0:11:34.46,0:11:35.50,Default,,0,0,0,,I'm a new person.
+Dialogue: 0,0:11:35.59,0:11:37.72,Default,,0,0,0,,-A new boy!\N-[Envy grunts, huffs]
+Dialogue: 0,0:11:37.80,0:11:39.26,Default,,0,0,0,,[Todd] My skin is clearer!
+Dialogue: 0,0:11:39.34,0:11:40.51,Default,,0,0,0,,It's love.
+Dialogue: 0,0:11:41.05,0:11:42.76,Default,,0,0,0,,[gasps] Hmm?
+Dialogue: 0,0:11:44.27,0:11:45.56,Default,,0,0,0,,She's walking away?
+Dialogue: 0,0:11:46.56,0:11:48.02,Default,,0,0,0,,I thought she'd be happy for me.
+Dialogue: 0,0:11:48.10,0:11:51.98,Default,,0,0,0,,[interviewer] Ugh, Todd, what happened to\Nall that "vegans never waver" stuff?
+Dialogue: 0,0:11:52.07,0:11:55.95,Default,,0,0,0,,I never said that.\NI said, "vegans never wafer."
+Dialogue: 0,0:11:56.61,0:11:58.99,Default,,0,0,0,,We don't eat wafers. That's true.
+Dialogue: 0,0:11:59.49,0:12:00.83,Default,,0,0,0,,They never waver.
+Dialogue: 0,0:12:00.91,0:12:02.91,Default,,0,0,0,,-Never waver… Never waver…\N-[dramatic music plays]
+Dialogue: 0,0:12:03.58,0:12:08.67,Default,,0,0,0,,Look, any rumors about me having\Na very hot on-set affair are just rumors.
+Dialogue: 0,0:12:08.75,0:12:10.29,Default,,0,0,0,,-I'm-- Hmm?\N-[Envy huffs]
+Dialogue: 0,0:12:10.92,0:12:12.84,Default,,0,0,0,,Excuse me, I'm talking to the camera here.
+Dialogue: 0,0:12:12.92,0:12:15.42,Default,,0,0,0,,Tell him what you just told me.
+Dialogue: 0,0:12:15.51,0:12:17.72,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:12:17.80,0:12:20.93,Default,,0,0,0,,I'm… [groans, yells]
+Dialogue: 0,0:12:21.01,0:12:22.39,Default,,0,0,0,,[whoosh]
+Dialogue: 0,0:12:22.47,0:12:24.97,Default,,0,0,0,,-He's in love with me, isn't he?\N-[Todd blubbers]
+Dialogue: 0,0:12:25.06,0:12:25.90,Default,,0,0,0,,Well?
+Dialogue: 0,0:12:25.97,0:12:27.51,Default,,0,0,0,,[continues blubbering]
+Dialogue: 0,0:12:27.60,0:12:28.52,Default,,0,0,0,,Mm-hmm.
+Dialogue: 0,0:12:29.10,0:12:31.44,Default,,0,0,0,,-[growls]\N-I'll fix this.
+Dialogue: 0,0:12:31.52,0:12:35.61,Default,,0,0,0,,Todd, buddy,\Nthis was just an on-set fling.
+Dialogue: 0,0:12:35.69,0:12:37.23,Default,,0,0,0,,Huh? What?
+Dialogue: 0,0:12:37.32,0:12:40.24,Default,,0,0,0,,When the movie ends,\Nso does the relationship.
+Dialogue: 0,0:12:40.32,0:12:41.45,Default,,0,0,0,,Tale as old as time.
+Dialogue: 0,0:12:42.03,0:12:44.41,Default,,0,0,0,,[shakily] You don't love me?
+Dialogue: 0,0:12:44.91,0:12:47.08,Default,,0,0,0,,But what about the sparks?
+Dialogue: 0,0:12:48.00,0:12:49.21,Default,,0,0,0,,What sparks?
+Dialogue: 0,0:12:49.29,0:12:51.29,Default,,0,0,0,,-[dramatic music playing]\N-[groans]
+Dialogue: 0,0:12:51.37,0:12:52.21,Default,,0,0,0,,[whoosh]
+Dialogue: 0,0:12:52.29,0:12:53.12,Default,,0,0,0,,Todd!
+Dialogue: 0,0:12:53.21,0:12:54.63,Default,,0,0,0,,[snapping fingers] Baby! Sweetheart!
+Dialogue: 0,0:12:54.71,0:12:55.84,Default,,0,0,0,,[inflaming swell]
+Dialogue: 0,0:12:55.92,0:12:57.21,Default,,0,0,0,,-[Todd grunts]\N-[Envy gasps]
+Dialogue: 0,0:12:57.30,0:12:59.80,Default,,0,0,0,,-[Todd continues grunting]\N-[Wallace] Huh?
+Dialogue: 0,0:12:59.88,0:13:01.67,Default,,0,0,0,,[portal whooshing]
+Dialogue: 0,0:13:01.76,0:13:03.97,Default,,0,0,0,,[whirring]
+Dialogue: 0,0:13:04.89,0:13:08.73,Default,,0,0,0,,[growls, sighs]
+Dialogue: 0,0:13:08.81,0:13:10.23,Default,,0,0,0,,Wallace Wells!
+Dialogue: 0,0:13:10.31,0:13:12.23,Default,,0,0,0,,-[Wallace gasps]\N-[loud crash]
+Dialogue: 0,0:13:12.31,0:13:15.19,Default,,0,0,0,,You broke my boyfriend!
+Dialogue: 0,0:13:15.27,0:13:18.73,Default,,0,0,0,,-Prepare to die!\N-[Wallace grunting]
+Dialogue: 0,0:13:18.82,0:13:22.28,Default,,0,0,0,,-[both grunting]\N-[dramatic music playing]
+Dialogue: 0,0:13:24.32,0:13:26.74,Default,,0,0,0,,-[Wallace] No fair! [panting]\N-[Envy grunts]
+Dialogue: 0,0:13:26.83,0:13:28.75,Default,,0,0,0,,-[music halts]\N-Stop. Stop it.
+Dialogue: 0,0:13:28.83,0:13:32.00,Default,,0,0,0,,[sighs] Jeez, have some dignity.\NThis is a film set.
+Dialogue: 0,0:13:32.08,0:13:32.96,Default,,0,0,0,,[growls]
+Dialogue: 0,0:13:33.04,0:13:35.50,Default,,0,0,0,,If you want to fight with me,\Nfight with them.
+Dialogue: 0,0:13:35.59,0:13:36.80,Default,,0,0,0,,[dramatic swell]
+Dialogue: 0,0:13:37.80,0:13:41.30,Default,,0,0,0,,-[stunt doubles grunting]\N-[whimsical music playing]
+Dialogue: 0,0:13:41.38,0:13:42.80,Default,,0,0,0,,[Envy] Four stunt doubles?
+Dialogue: 0,0:13:42.88,0:13:45.05,Default,,0,0,0,,They only gave me one!
+Dialogue: 0,0:13:45.14,0:13:46.43,Default,,0,0,0,,[Wallace] It's in my contract.
+Dialogue: 0,0:13:46.93,0:13:48.72,Default,,0,0,0,,-[dramatic sting]\N-Get a better lawyer, baby.
+Dialogue: 0,0:13:48.81,0:13:49.77,Default,,0,0,0,,[Envy growls]
+Dialogue: 0,0:13:51.14,0:13:53.43,Default,,0,0,0,,Ramona, time for stunts!
+Dialogue: 0,0:13:53.52,0:13:56.65,Default,,0,0,0,,-Wait, what? I'm doing an interview--\N-Do you want to keep your job?
+Dialogue: 0,0:13:56.73,0:13:58.61,Default,,0,0,0,,[swells, chimes]
+Dialogue: 0,0:13:58.69,0:14:00.19,Default,,0,0,0,,[interviewer] Where's everybody going?
+Dialogue: 0,0:14:00.28,0:14:01.49,Default,,0,0,0,,[camera rattles]
+Dialogue: 0,0:14:01.57,0:14:05.28,Default,,0,0,0,,[interviewer panting]
+Dialogue: 0,0:14:06.07,0:14:07.99,Default,,0,0,0,,-Um…\N-[dramatic music playing]
+Dialogue: 0,0:14:08.08,0:14:11.00,Default,,0,0,0,,[stunt doubles grunting]
+Dialogue: 0,0:14:11.08,0:14:12.54,Default,,0,0,0,,[whooshes]
+Dialogue: 0,0:14:12.62,0:14:15.50,Default,,0,0,0,,[announcer] Wallace Wells\Nversus Envy Adams!
+Dialogue: 0,0:14:15.58,0:14:17.33,Default,,0,0,0,,-Fight!\N-[bell dings]
+Dialogue: 0,0:14:17.42,0:14:18.59,Default,,0,0,0,,[interviewer] Who said that?
+Dialogue: 0,0:14:18.67,0:14:20.17,Default,,0,0,0,,[announcer] Uh, nobody.
+Dialogue: 0,0:14:20.88,0:14:22.63,Default,,0,0,0,,What part of the movie is this?
+Dialogue: 0,0:14:22.72,0:14:24.60,Default,,0,0,0,,[both grunting]
+Dialogue: 0,0:14:24.68,0:14:26.06,Default,,0,0,0,,[Wallace] Don't embarrass me, guys!
+Dialogue: 0,0:14:26.14,0:14:28.43,Default,,0,0,0,,[yelling]
+Dialogue: 0,0:14:28.51,0:14:29.51,Default,,0,0,0,,[Ramona growls]
+Dialogue: 0,0:14:29.60,0:14:31.10,Default,,0,0,0,,Straight Wallace?
+Dialogue: 0,0:14:31.18,0:14:33.31,Default,,0,0,0,,-You're a stunt double now?\N-[grunts]
+Dialogue: 0,0:14:33.39,0:14:36.69,Default,,0,0,0,,Why are you acting like that's weird?\NYou made the exact same career change.
+Dialogue: 0,0:14:36.77,0:14:40.07,Default,,0,0,0,,-Well, I did it for very specific reasons.\N-[groaning]
+Dialogue: 0,0:14:40.65,0:14:44.24,Default,,0,0,0,,Fight them! Fight the Wallaces!\NIf you lose, you're fired.
+Dialogue: 0,0:14:44.32,0:14:48.45,Default,,0,0,0,,-[whooshing]\N-[grunting]
+Dialogue: 0,0:14:48.53,0:14:50.95,Default,,0,0,0,,That's the sloppiest headbutt\NI've ever seen.
+Dialogue: 0,0:14:51.45,0:14:53.91,Default,,0,0,0,,-[grunting]\N-[action music playing]
+Dialogue: 0,0:14:54.00,0:14:56.46,Default,,0,0,0,,[both grunting]
+Dialogue: 0,0:14:56.54,0:14:58.96,Default,,0,0,0,,You call that a backflip? Terrible form!
+Dialogue: 0,0:14:59.04,0:15:01.71,Default,,0,0,0,,[both grunting]
+Dialogue: 0,0:15:02.38,0:15:06.09,Default,,0,0,0,,You give stunts a bad name.\NThis is tragic. You're all so slow!
+Dialogue: 0,0:15:06.18,0:15:10.23,Default,,0,0,0,,[grunting continues]
+Dialogue: 0,0:15:10.31,0:15:11.48,Default,,0,0,0,,[Ramona yells]
+Dialogue: 0,0:15:11.56,0:15:14.65,Default,,0,0,0,,When was the last time you hit the gym?\NToo many french fries!
+Dialogue: 0,0:15:14.73,0:15:16.07,Default,,0,0,0,,[straight Wallace] Come on, man.
+Dialogue: 0,0:15:16.14,0:15:17.22,Default,,0,0,0,,-Huh?\N-[music warps]
+Dialogue: 0,0:15:17.31,0:15:20.90,Default,,0,0,0,,We can handle physical abuse,\Nbut we draw the line at verbal abuse.
+Dialogue: 0,0:15:21.02,0:15:24.32,Default,,0,0,0,,[all crying]
+Dialogue: 0,0:15:24.95,0:15:25.83,Default,,0,0,0,,Hey!
+Dialogue: 0,0:15:26.40,0:15:28.95,Default,,0,0,0,,-[Envy] Well, well, Wells.\N-[music resumes]
+Dialogue: 0,0:15:29.03,0:15:32.16,Default,,0,0,0,,I guess now it's time\Nfor you to fight your own fight.
+Dialogue: 0,0:15:32.24,0:15:34.66,Default,,0,0,0,,But not against me, against Ramona.
+Dialogue: 0,0:15:34.75,0:15:37.59,Default,,0,0,0,,-[whoosh]\N-Ugh! Okay, time out, cut!
+Dialogue: 0,0:15:37.67,0:15:38.84,Default,,0,0,0,,[music stops]
+Dialogue: 0,0:15:38.92,0:15:41.84,Default,,0,0,0,,Why does your character want\Nto fight Wallace in the first place?
+Dialogue: 0,0:15:41.92,0:15:44.88,Default,,0,0,0,,[Envy] This isn't for the movie.\NThis is for real life.
+Dialogue: 0,0:15:44.97,0:15:46.14,Default,,0,0,0,,[whoosh]
+Dialogue: 0,0:15:46.22,0:15:47.51,Default,,0,0,0,,I broke her boyfriend.
+Dialogue: 0,0:15:47.59,0:15:48.59,Default,,0,0,0,,[whoosh]
+Dialogue: 0,0:15:48.68,0:15:50.85,Default,,0,0,0,,-You and Todd? Hmm.\N-[music resumes]
+Dialogue: 0,0:15:50.93,0:15:53.31,Default,,0,0,0,,-[whoosh]\N-[growls]
+Dialogue: 0,0:15:54.64,0:15:57.35,Default,,0,0,0,,-No more stunts. Where is he?\N-[music builds, halts]
+Dialogue: 0,0:16:01.36,0:16:03.20,Default,,0,0,0,,[Ramona] Todd, we need to talk.
+Dialogue: 0,0:16:05.69,0:16:06.73,Default,,0,0,0,,-[Envy gasps]\N-[Ramona] Ugh!
+Dialogue: 0,0:16:08.49,0:16:09.74,Default,,0,0,0,,[Envy] Oh, Todd.
+Dialogue: 0,0:16:09.82,0:16:11.78,Default,,0,0,0,,Breaking vegan edge?
+Dialogue: 0,0:16:12.53,0:16:14.74,Default,,0,0,0,,[exhales] Step inside.
+Dialogue: 0,0:16:19.62,0:16:23.12,Default,,0,0,0,,Welcome to my crib.\NLet me give you a quick tour.
+Dialogue: 0,0:16:23.21,0:16:25.34,Default,,0,0,0,,[hip-hop music playing]
+Dialogue: 0,0:16:25.42,0:16:28.59,Default,,0,0,0,,Over there is the first place\NI made out with Wallace.
+Dialogue: 0,0:16:28.68,0:16:30.02,Default,,0,0,0,,-[harp glissando]\N-[Todd sighs]
+Dialogue: 0,0:16:30.09,0:16:33.55,Default,,0,0,0,,This is the second place\NI made out with Wallace.
+Dialogue: 0,0:16:34.51,0:16:37.26,Default,,0,0,0,,-And this is the third place where I--\N-[harp glissando]
+Dialogue: 0,0:16:37.35,0:16:39.10,Default,,0,0,0,,Nobody needs this information, Todd.
+Dialogue: 0,0:16:39.19,0:16:40.57,Default,,0,0,0,,Yeah, I… I think we're good.
+Dialogue: 0,0:16:40.65,0:16:42.99,Default,,0,0,0,,[Todd] This trailer holds\Nso many memories.
+Dialogue: 0,0:16:43.06,0:16:46.77,Default,,0,0,0,,It's, uh, where I fell in love\Nfor the first time.
+Dialogue: 0,0:16:46.86,0:16:48.24,Default,,0,0,0,,The first time?
+Dialogue: 0,0:16:48.78,0:16:53.33,Default,,0,0,0,,Envy, what we had was fun,\Nbut I discovered a new kind of fun.
+Dialogue: 0,0:16:53.95,0:16:57.08,Default,,0,0,0,,The kind of fun\Nwhere you care about another person.
+Dialogue: 0,0:16:57.91,0:16:59.20,Default,,0,0,0,,You wouldn't understand.
+Dialogue: 0,0:17:00.08,0:17:01.54,Default,,0,0,0,,What about us?
+Dialogue: 0,0:17:01.62,0:17:04.92,Default,,0,0,0,,You've known him for three [bleep] days!
+Dialogue: 0,0:17:05.00,0:17:06.33,Default,,0,0,0,,Is that all it's been?
+Dialogue: 0,0:17:06.42,0:17:08.71,Default,,0,0,0,,Even if it had just been two days,
+Dialogue: 0,0:17:08.80,0:17:11.14,Default,,0,0,0,,I'd be chasing that high\Nfor the rest of my life.
+Dialogue: 0,0:17:11.22,0:17:13.43,Default,,0,0,0,,-You can't fight the moonlight, babe.\N-[Envy] Huh?
+Dialogue: 0,0:17:14.01,0:17:16.43,Default,,0,0,0,,-[enchanted swell]\N-[horn blows]
+Dialogue: 0,0:17:17.22,0:17:19.72,Default,,0,0,0,,All right, I'm too famous\Nfor this conversation.
+Dialogue: 0,0:17:19.81,0:17:21.15,Default,,0,0,0,,We're done. Goodbye.
+Dialogue: 0,0:17:21.23,0:17:22.40,Default,,0,0,0,,-Hold on.\N-[Envy] Hmm?
+Dialogue: 0,0:17:22.98,0:17:24.82,Default,,0,0,0,,We need to talk about Scott Pilgrim.
+Dialogue: 0,0:17:25.32,0:17:26.53,Default,,0,0,0,,I'm Scott Pilgrim.
+Dialogue: 0,0:17:26.61,0:17:29.11,Default,,0,0,0,,No, the real Scott Pilgrim.
+Dialogue: 0,0:17:29.19,0:17:31.73,Default,,0,0,0,,The guy you kidnapped\Nusing a vegan portal.
+Dialogue: 0,0:17:34.99,0:17:37.95,Default,,0,0,0,,[VCR whirring]
+Dialogue: 0,0:17:38.04,0:17:38.87,Default,,0,0,0,,Here.
+Dialogue: 0,0:17:41.25,0:17:44.21,Default,,0,0,0,,I don't know if you did this alone,\Nor if Envy put you up to it.
+Dialogue: 0,0:17:44.29,0:17:46.17,Default,,0,0,0,,No one puts me up to anything.
+Dialogue: 0,0:17:46.75,0:17:48.42,Default,,0,0,0,,Only I put me up to things.
+Dialogue: 0,0:17:48.96,0:17:50.75,Default,,0,0,0,,It's a vegan portal, all right.
+Dialogue: 0,0:17:50.84,0:17:53.72,Default,,0,0,0,,But it's better than anything\NTodd's ever made.
+Dialogue: 0,0:17:53.80,0:17:56.39,Default,,0,0,0,,I mean, look at\Nthe thought that went into it,
+Dialogue: 0,0:17:56.47,0:17:57.85,Default,,0,0,0,,the craftsmanship.
+Dialogue: 0,0:17:57.93,0:17:59.52,Default,,0,0,0,,Todd didn't do this.
+Dialogue: 0,0:18:00.02,0:18:02.15,Default,,0,0,0,,-[Todd] That was rude…\N-[whirring, chiming]
+Dialogue: 0,0:18:02.23,0:18:03.40,Default,,0,0,0,,…but I'll allow it.
+Dialogue: 0,0:18:04.44,0:18:05.27,Default,,0,0,0,,[whoosh]
+Dialogue: 0,0:18:05.36,0:18:08.03,Default,,0,0,0,,You spent three days following my orders
+Dialogue: 0,0:18:08.11,0:18:10.86,Default,,0,0,0,,because you wanted\Nto show Todd a video of a portal?
+Dialogue: 0,0:18:10.94,0:18:12.61,Default,,0,0,0,,You have no other leads?
+Dialogue: 0,0:18:12.70,0:18:13.83,Default,,0,0,0,,Tragic.
+Dialogue: 0,0:18:13.91,0:18:15.45,Default,,0,0,0,,Looks like you're never gonna find him.
+Dialogue: 0,0:18:15.53,0:18:17.32,Default,,0,0,0,,-[toilet flushing]\N-Maybe you should give up.
+Dialogue: 0,0:18:17.41,0:18:20.21,Default,,0,0,0,,Sometimes you just need\Nto leave losers in the past.
+Dialogue: 0,0:18:20.29,0:18:21.38,Default,,0,0,0,,[whoosh]
+Dialogue: 0,0:18:21.45,0:18:23.45,Default,,0,0,0,,Are you talking about Scott or me?
+Dialogue: 0,0:18:26.67,0:18:28.00,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:18:30.09,0:18:32.34,Default,,0,0,0,,And by the way, you're fired.
+Dialogue: 0,0:18:32.42,0:18:33.46,Default,,0,0,0,,I quit.
+Dialogue: 0,0:18:37.43,0:18:40.10,Default,,0,0,0,,[stunt doubles crying]
+Dialogue: 0,0:18:41.14,0:18:42.27,Default,,0,0,0,,[Ramona sighs]
+Dialogue: 0,0:18:42.35,0:18:44.60,Default,,0,0,0,,[helicopter blades whirring]
+Dialogue: 0,0:18:44.69,0:18:46.36,Default,,0,0,0,,[grunts, sighs]
+Dialogue: 0,0:18:50.69,0:18:53.82,Default,,0,0,0,,-["Sharp Dressed Man" by ZZ Top playing]\N-[all] Huh?
+Dialogue: 0,0:19:06.04,0:19:08.92,Default,,0,0,0,,Uh, Mr. Patel,\Nwelcome to the Great White North.
+Dialogue: 0,0:19:09.00,0:19:12.42,Default,,0,0,0,,Yeah, yeah, it's great.\NEveryone here works for me, right?
+Dialogue: 0,0:19:12.51,0:19:14.18,Default,,0,0,0,,-Yes, sir!\N-Good!
+Dialogue: 0,0:19:14.67,0:19:15.50,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:19:16.05,0:19:18.55,Default,,0,0,0,,Ha! You're all fired!
+Dialogue: 0,0:19:18.64,0:19:20.18,Default,,0,0,0,,[man] Sir, did… did you just say--
+Dialogue: 0,0:19:20.26,0:19:21.68,Default,,0,0,0,,Shut up! Guards!
+Dialogue: 0,0:19:22.60,0:19:23.77,Default,,0,0,0,,[yells]
+Dialogue: 0,0:19:25.06,0:19:26.60,Default,,0,0,0,,Hey, you! You over there.
+Dialogue: 0,0:19:27.73,0:19:29.86,Default,,0,0,0,,-Aren't you the director?\N-Yes!
+Dialogue: 0,0:19:29.94,0:19:31.36,Default,,0,0,0,,-[Matthew] You're fired!\N-No!
+Dialogue: 0,0:19:31.44,0:19:33.23,Default,,0,0,0,,-[loud bang]\N-[coins jingle]
+Dialogue: 0,0:19:33.86,0:19:36.61,Default,,0,0,0,,What? Are you shooting\Na documentary or something?
+Dialogue: 0,0:19:36.70,0:19:38.54,Default,,0,0,0,,-[man] Yeah, uh-huh.\N-[squeaks]
+Dialogue: 0,0:19:38.62,0:19:40.50,Default,,0,0,0,,Huh. Well, not anymore.
+Dialogue: 0,0:19:40.58,0:19:42.75,Default,,0,0,0,,-[man] Hey, man. Get off me, man. Stop.\N-[camera beeps]
+Dialogue: 0,0:19:46.37,0:19:49.12,Default,,0,0,0,,[interviewer] Well, that was a waste\Nof our precious little time.
+Dialogue: 0,0:19:49.63,0:19:52.09,Default,,0,0,0,,All those people are cuckoo crazy.\NAll of them are.
+Dialogue: 0,0:19:53.17,0:19:55.30,Default,,0,0,0,,All of you, go home. Take off!
+Dialogue: 0,0:19:55.38,0:19:57.34,Default,,0,0,0,,Oh, we don't work for you.
+Dialogue: 0,0:19:58.13,0:20:01.68,Default,,0,0,0,,We just want a moment of your time.\NWe have an exciting opportunity.
+Dialogue: 0,0:20:01.76,0:20:07.10,Default,,0,0,0,,[Knives] If you give us a chance,\Nwe will blow your mind!
+Dialogue: 0,0:20:07.19,0:20:08.27,Default,,0,0,0,,Hmm.
+Dialogue: 0,0:20:08.35,0:20:12.23,Default,,0,0,0,,I like your moxie, kids.\NI have 30 seconds available next Tuesday.
+Dialogue: 0,0:20:14.11,0:20:15.61,Default,,0,0,0,,-[card thuds]\N-[both gasp]
+Dialogue: 0,0:20:16.49,0:20:18.70,Default,,0,0,0,,Call my girls. Let's make this happen.
+Dialogue: 0,0:20:19.20,0:20:22.37,Default,,0,0,0,,[Knives and Stephen squealing excitedly]
+Dialogue: 0,0:20:22.45,0:20:23.87,Default,,0,0,0,,-[Ramona] Matthew Patel.\N-Whoa.
+Dialogue: 0,0:20:23.95,0:20:25.12,Default,,0,0,0,,[dramatic music plays]
+Dialogue: 0,0:20:25.20,0:20:27.62,Default,,0,0,0,,[Matthew] Ramona Flowers.
+Dialogue: 0,0:20:28.29,0:20:30.75,Default,,0,0,0,,What's with the outfit? Are you a CEO?
+Dialogue: 0,0:20:31.25,0:20:33.88,Default,,0,0,0,,Actually, yes.\NI'm here to shut this movie down.
+Dialogue: 0,0:20:33.96,0:20:37.76,Default,,0,0,0,,I guess that was inevitable.\NIt's probably losing you a lot of money.
+Dialogue: 0,0:20:38.34,0:20:41.13,Default,,0,0,0,,Money? Who cares about money?
+Dialogue: 0,0:20:41.22,0:20:42.72,Default,,0,0,0,,Have you read the script?
+Dialogue: 0,0:20:43.22,0:20:46.89,Default,,0,0,0,,It's a character assassination of me,\NMatthew Patel!
+Dialogue: 0,0:20:46.98,0:20:50.90,Default,,0,0,0,,I won that fight!\NI punched Scott Pilgrim to death!
+Dialogue: 0,0:20:50.98,0:20:53.65,Default,,0,0,0,,Well, you didn't\Nactually punch him to death.
+Dialogue: 0,0:20:53.73,0:20:56.19,Default,,0,0,0,,Someone kidnapped him\Nand made it look like you won.
+Dialogue: 0,0:20:56.28,0:20:57.11,Default,,0,0,0,,Huh?
+Dialogue: 0,0:20:58.24,0:21:00.03,Default,,0,0,0,,-I didn't win?\N-[Ramona] No.
+Dialogue: 0,0:21:00.66,0:21:02.41,Default,,0,0,0,,-He's not dead?\N-[Ramona] No.
+Dialogue: 0,0:21:03.74,0:21:05.62,Default,,0,0,0,,-[Matthew] Is he mad at me?\N-I don't know, dude.
+Dialogue: 0,0:21:05.70,0:21:07.99,Default,,0,0,0,,I'm trying to find him\Nand figure out who did this.
+Dialogue: 0,0:21:08.87,0:21:12.25,Default,,0,0,0,,But you know I took my new-found\Nconfidence from killing Scott Pilgrim
+Dialogue: 0,0:21:12.33,0:21:14.42,Default,,0,0,0,,and went back and defeated Gideon, right?
+Dialogue: 0,0:21:14.50,0:21:15.42,Default,,0,0,0,,I'm sorry?
+Dialogue: 0,0:21:16.00,0:21:18.34,Default,,0,0,0,,[Matthew] I went up against Gideon\Nand won it all.
+Dialogue: 0,0:21:18.42,0:21:23.26,Default,,0,0,0,,Two record labels, this movie studio,\N14 animal shelters,
+Dialogue: 0,0:21:23.34,0:21:25.22,Default,,0,0,0,,and The League of Evil Exes.
+Dialogue: 0,0:21:25.85,0:21:29.56,Default,,0,0,0,,The empire's mine, and I plan to keep it.
+Dialogue: 0,0:21:29.64,0:21:33.52,Default,,0,0,0,,I won't make the same mistakes he made.\NI won't end up where he is now.
+Dialogue: 0,0:21:34.15,0:21:35.90,Default,,0,0,0,,Which is where exactly?
+Dialogue: 0,0:21:35.98,0:21:37.69,Default,,0,0,0,,[Matthew] Here, Toronto.
+Dialogue: 0,0:21:37.78,0:21:40.41,Default,,0,0,0,,He's shacking up with some girl\Nnamed Julie-something.
+Dialogue: 0,0:21:40.49,0:21:42.87,Default,,0,0,0,,Did you know\NGideon isn't even his real name?
+Dialogue: 0,0:21:42.95,0:21:44.24,Default,,0,0,0,,It's not?
+Dialogue: 0,0:21:44.32,0:21:47.45,Default,,0,0,0,,No, it's Gordon. Gordon Goose.
+Dialogue: 0,0:21:47.54,0:21:48.37,Default,,0,0,0,,What?
+Dialogue: 0,0:21:48.45,0:21:51.16,Default,,0,0,0,,[Matthew] Everything we knew\Nabout that guy was a lie.
+Dialogue: 0,0:21:52.50,0:21:55.71,Default,,0,0,0,,This Julie, it wouldn't be Julie Powers?
+Dialogue: 0,0:21:55.79,0:21:58.17,Default,,0,0,0,,Yeah, that's it. You know her?
+Dialogue: 0,0:21:58.25,0:21:59.42,Default,,0,0,0,,I thought I did.
+Dialogue: 0,0:22:07.31,0:22:08.27,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:22:13.56,0:22:17.48,Default,,0,0,0,,-[Matthew] Where are you going?\N-[Ramona] Julie Powers and I need to talk.
+Dialogue: 0,0:22:17.57,0:22:18.86,Default,,0,0,0,,[rollerblades rattling]
+Dialogue: 0,0:22:22.28,0:22:23.24,Default,,0,0,0,,[whizzing]
+Dialogue: 0,0:22:27.33,0:22:30.75,Default,,0,0,0,,[dramatic music playing]
+Dialogue: 0,0:22:39.34,0:22:41.30,Default,,0,0,0,,[music fades]
+Dialogue: 0,0:22:42.38,0:22:45.26,Default,,0,0,0,,["If You Could Read My Mind" by\NUltra Naté, Amber, Jocelyn Enriquez plays]
+Dialogue: 0,0:22:45.34,0:22:48.22,Default,,0,0,0,,♪ If you could read my mind, love ♪
+Dialogue: 0,0:22:48.30,0:22:51.51,Default,,0,0,0,,♪ What a tale my thoughts would tell ♪
+Dialogue: 0,0:22:52.31,0:22:59.15,Default,,0,0,0,,♪ Just like an old time movie\N'Bout a ghost from a wishing well ♪
+Dialogue: 0,0:22:59.73,0:23:04.28,Default,,0,0,0,,♪ In a castle dark or a fortress strong ♪
+Dialogue: 0,0:23:04.36,0:23:07.32,Default,,0,0,0,,♪ With chains upon my feet ♪
+Dialogue: 0,0:23:08.07,0:23:10.99,Default,,0,0,0,,♪ You know that ghost is me ♪
+Dialogue: 0,0:23:12.41,0:23:15.66,Default,,0,0,0,,♪ I don't know where we went wrong ♪
+Dialogue: 0,0:23:15.75,0:23:20.30,Default,,0,0,0,,♪ But the feeling's gone\NAnd I just can't get it back ♪
+Dialogue: 0,0:23:24.72,0:23:28.10,Default,,0,0,0,,♪ If you could read my mind, yeah ♪
+Dialogue: 0,0:23:28.18,0:23:31.73,Default,,0,0,0,,♪ If you could read my mind, love ♪
+Dialogue: 0,0:23:31.81,0:23:35.19,Default,,0,0,0,,♪ What a tale my thoughts would tell ♪
+Dialogue: 0,0:23:35.73,0:23:42.40,Default,,0,0,0,,♪ Just like a paperback novel\NThe kind that drugstores sell ♪
+Dialogue: 0,0:23:43.15,0:23:47.78,Default,,0,0,0,,♪ When you reach the part\NWhere the heartache comes ♪
+Dialogue: 0,0:23:47.86,0:23:50.78,Default,,0,0,0,,♪ The hero would be you ♪
+Dialogue: 0,0:23:51.74,0:23:54.54,Default,,0,0,0,,♪ Heroes often fail ♪
+Dialogue: 0,0:23:55.87,0:23:59.12,Default,,0,0,0,,♪ Never thought I could feel this way ♪
+Dialogue: 0,0:23:59.21,0:24:03.34,Default,,0,0,0,,♪ And I've got to say\NThat I just don't get it ♪
+Dialogue: 0,0:24:03.42,0:24:06.67,Default,,0,0,0,,♪ I don't know where we went wrong ♪
+Dialogue: 0,0:24:06.76,0:24:11.22,Default,,0,0,0,,♪ But the feeling's gone\NAnd I just can't get it back ♪
+Dialogue: 0,0:24:11.30,0:24:12.38,Default,,0,0,0,,[song fades]
